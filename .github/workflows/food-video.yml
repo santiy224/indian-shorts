@@ -26,3 +26,11 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           python main.py
+
+      - name: Upload generated files
+        uses: actions/upload-artifact@v4
+        with:
+          name: desi-street-food-video
+          path: output/
+          if-no-files-found: error
+          retention-days: 7
