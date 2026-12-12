@@ -3,7 +3,7 @@ import json
 import random
 import requests
 
-API_KEY = os.getenv("GEMINI_API_KEY")
+API_KEY = os.getenv"AQ.Ab8RN6INmfQ4670UfBIqNwVQXwwRZ_OrwiwIjfGyIvkDVKs4PA"
 MODEL = "gemini-2.5-flash"
 
 TOPICS = [
